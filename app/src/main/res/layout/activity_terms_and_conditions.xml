@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="#1E1E1E"
+    tools:context=".PrivacyPolicyActivity">
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/_20sdp"
+        android:layout_marginTop="@dimen/_30sdp"
+        android:id="@+id/NavTopId">
+
+        <ImageButton
+            android:layout_width="@dimen/_12sdp"
+            android:layout_height="@dimen/_24sdp"
+            android:id="@+id/backBtnId"
+            android:layout_centerVertical="true"
+            android:background="@drawable/weui_arrow_filled"
+            />
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Terms and Conditions"
+            android:textSize="@dimen/_20sdp"
+            android:layout_toRightOf="@id/backBtnId"
+            android:layout_centerVertical="true"
+            android:layout_marginLeft="@dimen/_5sdp"
+            android:fontFamily="@font/bold_inter"
+            android:textColor="@color/white"/>
+
+    </RelativeLayout>
+
+    <WebView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:id="@+id/termsAndConditionsWebViewId"
+        android:layout_below="@id/NavTopId"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:layout_marginHorizontal="@dimen/_20sdp"/>
+
+
+
+
+
+</RelativeLayout>

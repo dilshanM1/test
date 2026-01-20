@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1E1E1E"
+    tools:context=".QuizActivity">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+
+>
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="@dimen/_300sdp"
+        android:layout_height="@dimen/_60sdp"
+        android:layout_centerHorizontal="true"
+        android:id="@+id/topicCardViewId"
+        app:cardCornerRadius="@dimen/_10sdp"
+        android:layout_marginTop="@dimen/_30sdp"
+        app:strokeWidth="0dp"
+        android:layout_marginHorizontal="@dimen/_10sdp"
+        >
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/quiz_rectangle"/>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginHorizontal="@dimen/_20sdp"
+            >
+
+            <ImageButton
+                android:layout_width="@dimen/_14sdp"
+                android:layout_height="@dimen/_28sdp"
+                android:id="@+id/quizBackBtnId"
+                android:background="@drawable/weui_arrow_filled"
+                android:layout_centerVertical="true"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/topicTxtId"
+                android:textColor="@color/white"
+                android:text="@string/toDayTask"
+                android:fontFamily="@font/bold_inter"
+                android:layout_marginLeft="@dimen/_5sdp"
+                android:textSize="@dimen/_15sdp"
+                android:layout_centerVertical="true"
+                android:layout_toRightOf="@id/quizBackBtnId"/>
+
+            <RelativeLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+                android:layout_centerVertical="true"
+                >
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:id="@+id/completePresentageTxtId"
+                    android:text="0%"
+                    android:textColor="@color/white"
+                    android:fontFamily="@font/bold_inter"
+                    android:textSize="@dimen/_30sdp"
+                    />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:id="@+id/topic2TxtId"
+                    android:textColor="@color/white"
+                    android:text="@string/completed"
+                    android:fontFamily="@font/bold_inter"
+                    android:textSize="@dimen/_11sdp"
+                    android:layout_centerVertical="true"
+                    android:layout_marginTop="@dimen/_minus10sdp"
+                    android:layout_below="@id/completePresentageTxtId"/>
+
+            </RelativeLayout>
+        </RelativeLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="@dimen/_300sdp"
+        android:layout_height="@dimen/_200sdp"
+        app:cardCornerRadius="@dimen/_10sdp"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:layout_below="@id/topicCardViewId"
+        android:id="@+id/quizCardViewId"
+        app:strokeWidth="@dimen/_2sdp"
+        app:strokeColor="#C01818"
+        android:layout_centerHorizontal="true"
+        android:layout_marginHorizontal="@dimen/_10sdp"
+        >
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#2B2B2B"/>
+
+<RelativeLayout
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    >
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/questionTxtId"
+            android:layout_marginHorizontal="@dimen/_10sdp"
+            android:textColor="@color/white"
+            android:text="ප්‍රශ්න"
+            android:layout_centerInParent="true"
+            android:textAlignment="center"
+            android:fontFamily="@font/sinhala_bold"
+            android:textSize="@dimen/_18sdp"
+            />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/coudDownTxtId"
+        android:text="60"
+        android:layout_alignParentBottom="true"
+        android:textColor="@color/white"
+        android:fontFamily="@font/bold_inter"
+        android:textSize="@dimen/_15sdp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="@dimen/_15sdp"/>
+</RelativeLayout>
+
+    </com.google.android.material.card.MaterialCardView>
+
+    <LinearLayout
+        android:layout_width="@dimen/_290sdp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@id/quizCardViewId"
+        android:layout_marginTop="@dimen/_20sdp"
+        android:weightSum="2"
+        >
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:weightSum="2"
+            >
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="@dimen/_140sdp"
+                android:layout_height="@dimen/_48sdp"
+                app:cardCornerRadius="@dimen/_10sdp"
+                android:layout_below="@id/quizCardViewId"
+                android:id="@+id/answer1CardViewId"
+                app:strokeWidth="0dp"
+                android:layout_weight="1"
+                android:layout_marginRight="@dimen/_5sdp"
+                >
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:id="@+id/answer1TxtId"
+                        android:textColor="#BFFFFFFF"
+                        android:text="උත්තර අංක 1"
+                        android:layout_centerInParent="true"
+                        android:textAlignment="center"
+                        android:fontFamily="@font/sinhala_bold"
+                        android:textSize="@dimen/_12sdp"
+                        />
+
+                </RelativeLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="@dimen/_140sdp"
+                android:layout_height="@dimen/_48sdp"
+                app:cardCornerRadius="@dimen/_10sdp"
+                android:layout_below="@id/quizCardViewId"
+                android:id="@+id/answer2CardViewId"
+                app:strokeWidth="0dp"
+                android:layout_weight="2"
+                android:layout_marginLeft="@dimen/_5sdp"
+                >
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:id="@+id/answer2TxtId"
+                        android:textColor="#BFFFFFFF"
+                        android:text="උත්තර අංක 2"
+                        android:layout_centerInParent="true"
+                        android:textAlignment="center"
+                        android:fontFamily="@font/sinhala_bold"
+                        android:textSize="@dimen/_12sdp"
+                        />
+
+                </RelativeLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:gravity="center"
+            android:layout_weight="2"
+            android:weightSum="2"
+            >
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="@dimen/_140sdp"
+                android:layout_height="@dimen/_48sdp"
+                app:cardCornerRadius="@dimen/_10sdp"
+                android:layout_below="@id/quizCardViewId"
+                android:id="@+id/answer3CardViewId"
+                app:strokeWidth="0dp"
+                android:layout_weight="1"
+                android:layout_marginRight="@dimen/_5sdp"
+                >
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:id="@+id/answer3TxtId"
+                        android:textColor="#BFFFFFFF"
+                        android:text="උත්තර අංක 3"
+                        android:layout_centerInParent="true"
+                        android:textAlignment="center"
+                        android:fontFamily="@font/sinhala_bold"
+                        android:textSize="@dimen/_12sdp"
+                        />
+
+                </RelativeLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="@dimen/_140sdp"
+                android:layout_height="@dimen/_48sdp"
+                app:cardCornerRadius="@dimen/_10sdp"
+                android:layout_below="@id/quizCardViewId"
+                android:id="@+id/answer4CardViewId"
+                app:strokeWidth="0dp"
+                android:layout_weight="2"
+                android:layout_marginLeft="@dimen/_5sdp"
+                >
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:id="@+id/answer4TxtId"
+                        android:textColor="#BFFFFFFF"
+                        android:text="උත්තර අංක 4"
+                        android:layout_centerInParent="true"
+                        android:textAlignment="center"
+                        android:fontFamily="@font/sinhala_bold"
+                        android:textSize="@dimen/_12sdp"
+                        />
+                </RelativeLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>
+</ScrollView>

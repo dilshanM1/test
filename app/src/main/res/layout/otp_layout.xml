@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/otpLayout"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/mobile_number_enter"
+    >
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        >
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_gravity="center">
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:backgroundTint="@android:color/transparent"
+                app:strokeColor="@android:color/transparent"
+                >
+
+                <FrameLayout
+                    android:layout_width="@dimen/_250sdp"
+                    android:layout_height="@dimen/_350sdp"
+                    android:background="@drawable/signupback"/>
+                <RelativeLayout
+                    android:id="@+id/contentId"
+                    android:layout_marginTop="@dimen/_80sdp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    >
+                    <TextView
+                        android:id="@+id/headdind1Id"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Enter 6 Digit OTP"
+                        android:layout_centerHorizontal="true"
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/_20sdp"
+                        android:gravity="center"/>
+
+                    <TextView
+                        android:id="@+id/headdind2Id"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@id/headdind1Id"
+                        android:layout_centerHorizontal="true"
+                        android:text="Mobile Number"
+                        android:textStyle="bold"
+                        android:layout_marginTop="-5dp"
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/_20sdp"
+                        android:gravity="center"/>
+
+                    <com.chaos.view.PinView
+                        android:id="@+id/pinView"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@id/headdind2Id"
+                        android:layout_centerHorizontal="true"
+                        android:layout_marginTop="@dimen/_20sdp"
+                        android:inputType="number"
+                        android:itemBackground="@color/white"
+                        android:layout_gravity="center"
+                        android:textColor="#8C8C8C"
+                        app:itemCount="6"
+                        app:itemWidth="@dimen/_30sdp"
+                        app:itemHeight="@dimen/_40sdp"
+                        app:lineColor="#00FBC00A"
+                        app:itemRadius="@dimen/_5sdp"
+                        app:lineWidth="2dp"
+                        app:itemSpacing="8dp"
+                        />
+
+
+
+
+
+
+                    <com.google.android.material.button.MaterialButton
+                        style="@style/Widget.MaterialComponents.Button.Icon"
+                        android:layout_width="@dimen/_40sdp"
+                        android:layout_height="@dimen/_40sdp"
+                        android:id="@+id/otpComfirmBtnId"
+                        android:layout_below="@id/pinView"
+                        android:layout_marginTop="@dimen/_40sdp"
+                        android:layout_centerHorizontal="true"
+                        android:padding="0dp"
+                        android:insetLeft="0dp"
+                        android:insetTop="0dp"
+                        android:insetRight="0dp"
+                        android:insetBottom="0dp"
+                        app:icon="@drawable/mingcute_arrow_up_fill"
+                        app:iconTint="@android:color/white"
+                        app:iconSize="@dimen/_25sdp"
+                        app:iconPadding="0dp"
+                        app:iconGravity="textStart"
+                        app:backgroundTint="#FBC00A"
+                        android:background="@drawable/ellipse_3"
+                        />
+
+                </RelativeLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+        </RelativeLayout>
+    </ScrollView>
+</RelativeLayout>

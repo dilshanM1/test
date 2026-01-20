@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_centerInParent="true"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="@dimen/_250sdp"
+        android:layout_height="@dimen/_228sdp"
+        android:layout_centerHorizontal="true"
+        android:id="@+id/topicCardViewId"
+        app:cardCornerRadius="0dp"
+        app:cardBackgroundColor="@android:color/transparent"
+        android:background="@android:color/transparent"
+        android:backgroundTint="@android:color/transparent"
+        app:strokeWidth="0dp"
+        android:elevation="8dp"
+        >
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/rectangle_1"/>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginHorizontal="@dimen/_20sdp"
+            >
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/topic1TxtId"
+                android:textColor="@color/white"
+                android:text="@string/wellDone"
+                android:fontFamily="@font/bold_inter"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="@dimen/_20sdp"
+                android:textSize="@dimen/_20sdp"
+              />
+
+            <ImageView
+                android:layout_width="@dimen/_69sdp"
+                android:layout_height="@dimen/_69sdp"
+                android:id="@+id/smileIconId"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:layout_below="@id/topic1TxtId"
+                android:background="@drawable/streamline_flex_happy_face_solid"
+                android:layout_centerHorizontal="true"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/topicTxtId"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:textColor="@color/white"
+                android:text="ඉතුරු ප්‍රශ්න ටික කරන්න හෙට මේ වෙලාවටම එන්න..."
+                android:textAlignment="center"
+                android:fontFamily="@font/sinhala_bold"
+                android:textSize="@dimen/_15sdp"
+                android:layout_centerHorizontal="true"
+                android:layout_below="@id/smileIconId"
+                />
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/rectangle_54__1_"
+                android:layout_centerHorizontal="true"
+                android:layout_alignParentBottom="true"
+                />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/topicTxt4Id"
+                android:textColor="#9D0000"
+                android:text="@string/studyWell"
+                android:textAlignment="center"
+                android:fontFamily="@font/bold_inter"
+                android:textSize="@dimen/_15sdp"
+                android:layout_centerHorizontal="true"
+                android:layout_alignParentBottom="true"
+                android:layout_marginBottom="@dimen/_5sdp"
+                />
+
+
+</RelativeLayout>
+    </com.google.android.material.card.MaterialCardView>
+</RelativeLayout>

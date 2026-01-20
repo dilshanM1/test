@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="#1E1E1E"
+    tools:context=".ProfileFragment">
+<RelativeLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="@dimen/_20sdp"
+    android:layout_marginTop="@dimen/_30sdp"
+    android:id="@+id/NavTopId">
+
+    <ImageButton
+        android:layout_width="@dimen/_12sdp"
+        android:layout_height="@dimen/_24sdp"
+        android:id="@+id/backBtnId"
+        android:layout_centerVertical="true"
+        android:background="@drawable/weui_arrow_filled"
+        />
+
+
+<TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Profile"
+    android:textSize="@dimen/_20sdp"
+    android:layout_toRightOf="@id/backBtnId"
+    android:layout_marginLeft="@dimen/_5sdp"
+    android:layout_centerVertical="true"
+    android:fontFamily="@font/bold_inter"
+    android:textColor="@color/white"/>
+
+</RelativeLayout>
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="@dimen/_282sdp"
+        android:layout_height="@dimen/_300sdp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginHorizontal="@dimen/_20sdp"
+        android:layout_below="@id/NavTopId"
+        android:layout_marginTop="@dimen/_30sdp"
+        android:backgroundTint="#772323"
+        app:strokeWidth="@dimen/_1sdp"
+        app:strokeColor="#70989898"
+        >
+<RelativeLayout
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/profileCard"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="@dimen/_30sdp"
+            app:cardCornerRadius="60dp"
+            app:cardElevation="6dp"
+            app:cardBackgroundColor="@android:color/white">
+
+            <ImageView
+                android:id="@+id/profileImage"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:src="@drawable/_4419114_9070239" />
+
+        </com.google.android.material.card.MaterialCardView>
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_35sdp"
+        android:id="@+id/nameCardViewId"
+        android:backgroundTint="#0EE4101E"
+        app:strokeColor="#2BFFFFFF"
+        app:strokeWidth="1dp"
+        android:layout_below="@id/profileCard"
+        android:clickable="true"
+        android:focusable="true"
+        android:background="?attr/selectableItemBackground"
+        android:layout_marginHorizontal="@dimen/_10sdp"
+        android:layout_marginTop="@dimen/_8sdp">
+<RelativeLayout
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/childNameTxtId"
+            android:text="User"
+            android:textSize="@dimen/_16sdp"
+            android:fontFamily="@font/medium_inter"
+            android:layout_centerInParent="true"
+            android:layout_marginLeft="@dimen/_20sdp"
+            android:textColor="@color/white"/>
+</RelativeLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_35sdp"
+        android:id="@+id/cityCardViewId"
+        android:layout_below="@id/nameCardViewId"
+        android:backgroundTint="#0EE4101E"
+        app:strokeColor="#2BFFFFFF"
+        app:strokeWidth="1dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:background="?attr/selectableItemBackground"
+        android:layout_marginHorizontal="@dimen/_10sdp"
+        android:layout_marginTop="@dimen/_8sdp">
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/mobileNumberTxtId"
+                android:text="Mobile Number"
+                android:textSize="@dimen/_16sdp"
+                android:layout_centerInParent="true"
+                android:textColor="@color/white"/>
+        </RelativeLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="@dimen/_100sdp"
+        android:layout_height="@dimen/_50sdp"
+        android:id="@+id/sclCardViewId"
+        android:backgroundTint="#0EE4101E"
+        app:strokeColor="#2BFFFFFF"
+        app:cardCornerRadius="@dimen/_50sdp"
+        android:layout_centerHorizontal="true"
+        app:strokeWidth="1dp"
+        android:layout_below="@id/cityCardViewId"
+        android:clickable="true"
+        android:focusable="true"
+        android:background="?attr/selectableItemBackground"
+        android:layout_marginHorizontal="@dimen/_10sdp"
+        android:layout_marginTop="@dimen/_8sdp">
+        <RelativeLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:gravity="center">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/overallMarksTxtId"
+                android:text="0"
+                android:layout_centerHorizontal="true"
+                android:textAlignment="center"
+                android:textSize="@dimen/_16sdp"
+                android:textColor="@color/white"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/MarksTxtId"
+                android:layout_below="@id/overallMarksTxtId"
+                android:text="Marks"
+                android:textSize="@dimen/_10sdp"
+                android:textColor="@color/white"/>
+        </RelativeLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+
+
+
+</RelativeLayout>
+
+    </com.google.android.material.card.MaterialCardView>
+
+
+
+
+</RelativeLayout>

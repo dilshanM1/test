@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="#1E1E1E"
+    tools:context=".HomeFragment">
+
+<ScrollView
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        >
+
+<ImageView
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/_220sdp"
+    android:id="@+id/topRectangle"
+    android:background="@drawable/rectangle_45"
+    android:layout_centerHorizontal="true"
+    />
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_35sdp"
+        android:id="@+id/topNavLayerId"
+        >
+
+        <ImageButton
+            android:layout_width="@dimen/_34sdp"
+            android:layout_height="@dimen/_34sdp"
+            android:background="@drawable/group_81"
+            android:id="@+id/childProfilePicId"
+            android:layout_centerVertical="true"
+            android:layout_marginLeft="@dimen/_30sdp"
+            />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/childNameTxtId"
+            android:text="@string/childeName"
+            android:textSize="@dimen/_12sdp"
+            android:textColor="#B4B4B4"
+            android:layout_centerVertical="true"
+            android:layout_toEndOf="@id/childProfilePicId"
+            android:layout_marginLeft="@dimen/_5sdp"
+            android:fontFamily="@font/medium_inter"/>
+        <ImageButton
+            android:layout_width="@dimen/_31sdp"
+            android:layout_height="@dimen/_28sdp"
+            android:background="@drawable/group_69"
+            android:id="@+id/settingsBtnId"
+            android:layout_centerVertical="true"
+            android:layout_alignParentRight="true"
+            android:layout_marginRight="@dimen/_30sdp"
+            />
+
+
+    </RelativeLayout>
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="@dimen/_211sdp"
+        android:layout_height="@dimen/_211sdp"
+        android:id="@+id/marksOvalId"
+        android:layout_marginTop="@dimen/_20sdp"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@id/topNavLayerId"
+        android:backgroundTint="#AF9D4147"
+        app:cardCornerRadius="@dimen/_200sdp"
+        app:cardElevation="8dp"
+        app:strokeColor="@android:color/transparent">
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="@dimen/_190sdp"
+            android:layout_height="@dimen/_190sdp"
+            app:cardCornerRadius="@dimen/_190sdp"
+            android:background="@color/white"
+            app:cardElevation="10dp"
+            app:strokeWidth="0dp"
+            android:backgroundTint="#9D4147"
+            android:layout_gravity="center"/>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:elevation="11dp">
+
+            <RelativeLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true">
+
+                <TextView
+                    android:id="@+id/markCountTxtId"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerHorizontal="true"
+                    android:fontFamily="@font/medium_inter"
+                    android:text="000"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/_48sdp" />
+
+                <TextView
+                    android:id="@+id/markTxtId"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/markCountTxtId"
+                    android:layout_marginTop="@dimen/_minus16sdp"
+                    android:fontFamily="@font/medium_inter"
+                    android:text="@string/overrallMarks"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/_20sdp" />
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="@dimen/_40sdp"
+                    android:layout_height="@dimen/_40sdp"
+                    android:layout_below="@id/markTxtId"
+                    android:layout_centerHorizontal="true"
+                    app:cardCornerRadius="@dimen/_190sdp"
+                    android:background="@color/white"
+                    app:cardElevation="10dp"
+                    app:strokeWidth="0dp"
+                    android:backgroundTint="#F9BE0A"
+                    android:layout_gravity="center"
+                    >
+                    <ImageView
+                        android:layout_width="@dimen/_20sdp"
+                        android:layout_height="@dimen/_20sdp"
+                        android:layout_gravity="center"
+                        android:elevation="5dp"
+                        android:background="@drawable/solar_fire_bold"
+                        />
+                </com.google.android.material.card.MaterialCardView>
+
+            </RelativeLayout>
+        </RelativeLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+        <RelativeLayout
+            android:layout_width="@dimen/_338sdp"
+            android:layout_height="@dimen/_134sdp"
+            android:id="@+id/quizBigBtnId"
+            android:layout_below="@id/marksOvalId"
+            android:layout_centerHorizontal="true"
+            >
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="@dimen/_328sdp"
+            android:layout_height="@dimen/_120sdp"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:layout_marginHorizontal="@dimen/_10sdp"
+            app:cardCornerRadius="@dimen/_10sdp"
+            app:strokeColor="@android:color/transparent"
+            >
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/blue_gradient"/>
+<RelativeLayout
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    >
+<ImageView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="@drawable/group_73"
+    android:layout_centerVertical="true"
+    android:layout_marginLeft="@dimen/_55sdp"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:layout_width="@dimen/_95sdp"
+        android:layout_height="@dimen/_40sdp"
+        android:id="@+id/quizBigBtn"
+        android:layout_alignParentRight="true"
+        android:layout_centerVertical="true"
+        android:layout_marginRight="@dimen/_10sdp"
+        android:clickable="true"
+        android:focusable="true"
+        app:cornerRadius="@dimen/_20sdp"
+        android:textColor="@color/white"
+        android:text="@string/Attempt"
+        android:textSize="@dimen/_15sdp"
+        android:elevation="8dp"
+        app:elevation="@dimen/_10sdp"
+        android:backgroundTint="#FBC00A"
+        app:rippleColor="@color/white" />
+
+
+</RelativeLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <ImageView
+            android:layout_width="@dimen/_110sdp"
+            android:layout_height="@dimen/_170sdp"
+            android:background="@drawable/group"
+            android:layout_marginTop="@dimen/_2sdp"/>
+
+
+        </RelativeLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/quizBigBtnId"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:gravity="center">
+
+        <RelativeLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/passPaperBtnLayerId">
+
+            <ImageButton
+                android:layout_width="@dimen/_85sdp"
+                android:layout_height="@dimen/_100sdp"
+            android:id="@+id/passpaperBtnId"
+            android:background="@drawable/group_83"
+            />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/passPapers"
+                    android:textColor="#D9FFFFFF"
+                    android:textSize="@dimen/_10sdp"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginTop="@dimen/_77sdp"
+                    android:fontFamily="@font/bold_inter"/>
+
+        </RelativeLayout>
+
+            <RelativeLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/examResultsBtnLayerId"
+                android:layout_marginHorizontal="@dimen/_13sdp">
+
+                <ImageButton
+                    android:layout_width="@dimen/_85sdp"
+                    android:layout_height="@dimen/_100sdp"
+                    android:id="@+id/examResultsBtnId"
+                    android:background="@drawable/group_84"
+                    />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/examResults"
+                    android:textColor="#D9FFFFFF"
+                    android:textSize="@dimen/_10sdp"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginTop="@dimen/_77sdp"
+                    android:fontFamily="@font/bold_inter"/>
+
+            </RelativeLayout>
+            <RelativeLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/quizBtnLayerId">
+
+                <ImageButton
+                    android:layout_width="@dimen/_85sdp"
+                    android:layout_height="@dimen/_100sdp"
+                    android:id="@+id/quizBtnId"
+                    android:background="@drawable/group_85"
+                    />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/quiz"
+                    android:textColor="#D9FFFFFF"
+                    android:textSize="@dimen/_10sdp"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginTop="@dimen/_77sdp"
+                    android:fontFamily="@font/bold_inter"/>
+
+            </RelativeLayout>
+        </LinearLayout>
+
+    </RelativeLayout>
+
+</ScrollView>
+</RelativeLayout>

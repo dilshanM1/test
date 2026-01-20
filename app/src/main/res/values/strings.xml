@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">QuizApp</string>
+
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="childeName">User</string>
+    <string name="overrallMarks">Overall Marks</string>
+    <string name="Attempt">Attempt</string>
+    <string name="quiz">Quiz</string>
+    <string name="passPapers">Pass Papers</string>
+    <string name="examResults">Exam Results</string>
+    <string name="privacyPolicy">Privacy Policy</string>
+    <string name="Terms">Terms and Conditions</string>
+    <string name="shareApp">Share App</string>
+    <string name="moreApps">More Apps</string>
+    <string name="Unsubscribe">Unsubscribe</string>
+    <string name="child">Child</string>
+    <string name="registraition">Registration</string>
+    <string name="toDayTask">ToDay Task</string>
+    <string name="completed">Completed</string>
+    <string name="question">Who is the president\nin sri lanka?</string>
+
+    <string name="answer1">Kasun Bndara</string>
+    <string name="answer2">Kasun Bndara</string>
+    <string name="answer3">Kasun Bndara</string>
+    <string name="answer4">Kasun Bndara</string>
+
+
+    <string name="wellDone">Well Done</string>
+    <string name="cometommorow">Come Tomorrow to\nMore Quiz</string>
+    <string name="studyWell">Study Well</string>
+
+    <string name="unsubscribe">Unsubscribe?</string>
+    <string name="douwantunsubscribe">Do you want to unsubscribe\nfrom App</string>
+    <string name="no">No</string>
+    <string name="yes">Yes</string>
+
+</resources>

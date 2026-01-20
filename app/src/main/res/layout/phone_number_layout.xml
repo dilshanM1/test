@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/mobile_number_enter">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        >
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_gravity="center">
+
+
+
+    <com.google.android.material.card.MaterialCardView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:id="@+id/cardViewId"
+    android:layout_centerInParent="true"
+    android:backgroundTint="@android:color/transparent"
+    app:strokeColor="@android:color/transparent"
+    >
+
+    <FrameLayout
+        android:layout_width="@dimen/_250sdp"
+        android:layout_height="@dimen/_350sdp"
+        android:background="@drawable/signupback"/>
+    <RelativeLayout
+        android:id="@+id/contentId"
+        android:layout_marginTop="@dimen/_80sdp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        >
+    <TextView
+        android:id="@+id/headdind1Id"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Enter Your"
+        android:textStyle="bold"
+        android:layout_centerHorizontal="true"
+        android:textColor="@color/white"
+        android:textSize="@dimen/_20sdp"
+        android:gravity="center"/>
+
+    <TextView
+        android:id="@+id/headdind2Id"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/headdind1Id"
+        android:layout_centerHorizontal="true"
+        android:text="Mobile Number"
+        android:layout_marginTop="-5dp"
+        android:textColor="@color/white"
+        android:textSize="@dimen/_20sdp"
+        android:gravity="center"/>
+
+        <EditText
+            android:id="@+id/mobileNumberInsertEditTxtId"
+            android:layout_width="@dimen/_200sdp"
+            android:layout_height="@dimen/_31sdp"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="@dimen/_20sdp"
+            android:inputType="number"
+            android:maxLength="10"
+            android:textColor="#8C8C8C"
+            android:hint="Mobile Number"
+            android:textColorHint="#AF834040"
+            android:background="@drawable/text_box_white"
+            android:gravity="center"
+            android:layout_below="@id/headdind2Id"/>
+
+        <com.google.android.material.button.MaterialButton
+            style="@style/Widget.MaterialComponents.Button.Icon"
+            android:layout_width="@dimen/_40sdp"
+            android:layout_height="@dimen/_40sdp"
+            android:id="@+id/phoneNumberBtnId"
+            android:layout_below="@id/mobileNumberInsertEditTxtId"
+            android:layout_marginTop="@dimen/_40sdp"
+            android:layout_centerHorizontal="true"
+            android:padding="0dp"
+            android:insetLeft="0dp"
+            android:insetTop="0dp"
+            android:insetRight="0dp"
+            android:insetBottom="0dp"
+            app:icon="@drawable/mingcute_arrow_up_fill"
+        app:iconTint="@android:color/white"
+        app:iconSize="@dimen/_25sdp"
+        app:iconPadding="0dp"
+        app:iconGravity="textStart"
+        app:backgroundTint="#FBC00A"
+        android:background="@drawable/ellipse_3"
+        />
+
+
+
+
+    </RelativeLayout>
+</com.google.android.material.card.MaterialCardView>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_160sdp"
+        android:layout_below="@id/cardViewId"
+        android:layout_centerHorizontal="true"
+        android:text="By clicking register button, You are agree to our terms and conditions.\n
+You can deactivate from the service anytime.\n
+LKR 10+tax daily for prepaid users and LKR 300+tax \n
+monthly for mobitel postpaid users."
+        android:textColor="@color/white"
+        android:textSize="@dimen/_8sdp"
+        android:gravity="center"/>
+
+
+
+        </RelativeLayout>
+    </ScrollView>
+        </RelativeLayout>
+
